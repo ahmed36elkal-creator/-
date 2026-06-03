@@ -1,0 +1,6 @@
+{
+  "name": "ميثاق",
+  "description": "تطبيق ميثاق للكفالة الآمنة والشفافة للأيتام وتتبع الأثر بالتعاون مع جمعية البركة، بالإضافة لتقديم خدمات النقل والمعيشة المتكاملة لذوي الهمم",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
